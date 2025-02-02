@@ -139,3 +139,5 @@ $ exit
 $ umount -lR /mnt
 $ reboot
 ```
+
+Next: [Enable secure boot](https://github.com/uiriansan/hyprdots/wiki/Enable-secure-boot)
