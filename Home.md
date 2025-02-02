@@ -140,4 +140,4 @@ $ umount -lR /mnt
 $ reboot
 ```
 
-Next: [Enable secure boot](https://github.com/uiriansan/hyprdots/wiki/Environment)
+Next: [Set up environment](https://github.com/uiriansan/hyprdots/wiki/Environment)
