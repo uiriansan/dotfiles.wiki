@@ -1,3 +1,3 @@
 # Enable secure boot
 
-Prev: []()
+Prev: [Set up environment](https://github.com/uiriansan/hyprdots/wiki/Environment)
