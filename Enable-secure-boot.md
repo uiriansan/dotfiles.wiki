@@ -1,0 +1,1 @@
+# Arch Linux | Enable secure boot
