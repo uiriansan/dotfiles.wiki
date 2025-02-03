@@ -38,7 +38,7 @@ Here my specs:
 Every command bellow is meant to be run on a fresh Arch Linux installation. Proceed with caution.
 
 ### Setup script
-**⚠️ This script might break your system!** Read the [section bellow](https://github.com/uiriansan/hyprdots/wiki/Environment/#Manual_installation) to see what it does before running.
+**⚠️ This script might break your system!** Read the [section bellow](#Manual_installation) to see what it does before running.
 
 ```bash
 $ git clone https://github.com/uiriansan/hyprdots && cd hyprdots && ./setup.sh | bash
