@@ -1,5 +1,45 @@
 **I do not recommend you to follow this guide.** I am just saving it here in case I need it in the future.
 
+# Shared partition
+If you want a shared partition to easily share files between Windows and Linux, make sure to create it before installing Arch.
+
+### Windows
+1. Create the partition using the Disk Management tool and format it as NTFS. Make sure to assign a drive letter so it shows in File Explorer.
+
+### Arch
+1. Install [ntfs-3g](https://wiki.archlinux.org/title/NTFS-3G)
+```bash
+$ sudo pacman -S ntfs-3g
+```
+
+2. Verify the partition name:
+```bash
+$ lsblk
+```
+
+3. Mount the partition
+```bash
+$ mkdir -p /Windows
+$ mount /dev/<partition_name> /Windows
+```
+
+### Mount automatically on boot
+
+1. Check the partition UUID:
+```bash
+$ lsblk -f
+```
+
+2. Edit ```/etc/fstab```
+```bash
+$ sudoedit /etc/fstab
+```
+
+3. Append the following line to the end of the file:
+```bash
+UUID=<shared_partition_uuid>    /Windows    ntfs    defaults    0 2
+```
+
 # Arch Linux/Windows 11 dual boot installation guide
 
 1. **Make sure there is enough free space to install.**
