@@ -143,4 +143,4 @@ $ ./savepkgs.sh
 
 -- --
 Prev: [Arch Linux installation guide](https://github.com/uiriansan/hyprdots/wiki/)\
-Next: [Enable secure boot](https://github.com/uiriansan/hyprdots/wiki/Secure-boot)
+Next: [Extras](https://github.com/uiriansan/hyprdots/wiki/Extras)
