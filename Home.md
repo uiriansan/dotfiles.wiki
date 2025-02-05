@@ -114,9 +114,9 @@ $ passwd
 
 14. **Create user**
 ```bash
-$ useradd -m uirian
-$ passwd uirian
-$ usermod -aG wheel,storage,power uirian
+$ useradd -m <username>
+$ passwd <username>
+$ usermod -aG wheel,storage,power <username>
 
 # Edit visudo and uncomment this line: %wheel ALL=(ALL) ALL
 $ EDITOR=nvim visudo
