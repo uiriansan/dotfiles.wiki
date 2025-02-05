@@ -161,7 +161,7 @@ $ pacman -S os-prober
 # Edit /etc/default/grub and uncomment this line: GRUB_DISABLE_OS_PROBER=false
 $ nvim /etc/default/grub
 
-$ grub-install --target=x86_64-efi --bootloader-id="Grub - Arch Linux" --recheck
+$ grub-install --target=x86_64-efi --bootloader-id="Grub - Arch Linux" --efi-directory=<efi_partition> --modules="tpm" --disable-shim-lock
 $ grub-mkconfig -o /boot/grub/grub.cfg 
 # Make sure Windows boot entry is found.
 ```
