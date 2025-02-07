@@ -1,4 +1,5 @@
-**⚠️ I do not recommend you to follow this guide.** I am just saving it here in case I need it in the future.
+> [!WARNING]
+> I do not recommend you to follow this guide. I am just saving it here in case I need it in the future.
 
 # Shared partition
 If you want a shared partition to easily share files between Windows and Linux, make sure to create it before installing Arch.
