@@ -1,6 +1,8 @@
 # Set up environment
 
-⚠️ **I created this guide exclusively for future reference and thus optimized it for my PC config. Make sure to install the correct drivers for yours.**
+> [!WARNING]  
+> I created this guide exclusively for future reference and thus optimized it for my PC config. Make sure to install the correct drivers for yours.
+
 Here my specs:
 <table>
     <tbody>
@@ -38,7 +40,8 @@ Here my specs:
 Every command bellow is meant to be run on a fresh Arch Linux installation. Proceed with caution.
 
 ### Setup script
-**⚠️ This script might break your system!** Read the [section bellow](#Manual_installation) to see what it does before running.
+> [!WARNING]
+> This script might break your system! Read the manual installation section bellow to see what it does before running.
 
 ```bash
 $ git clone https://github.com/uiriansan/hyprdots && cd hyprdots && ./setup.sh | bash
