@@ -62,6 +62,7 @@ $ sudo pacman -Syu
 3. Clone this repo and copy its contents into ```~/.config```
 ```bash
 $ git clone https://github.com/uiriansan/hyprdots
+$ cd hyprdots
 $ cp -r . ~/.config
 ```
 
