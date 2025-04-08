@@ -44,7 +44,7 @@ Every command bellow is meant to be run on a fresh Arch Linux installation. Proc
 > This script might break your system! Read the manual installation section bellow to see what it does before running.
 
 ```bash
-$ git clone https://github.com/uiriansan/hyprdots && cd hyprdots && ./setup.sh | bash
+$ git clone --recursive https://github.com/uiriansan/hyprdots && cd hyprdots && ./setup.sh | bash
 ```
 
 ### Manual installation
