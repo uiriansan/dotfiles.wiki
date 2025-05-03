@@ -46,6 +46,20 @@ Every command bellow is meant to be run on a fresh Arch Linux installation. Proc
 $ git clone --recursive https://github.com/uiriansan/hyprdots && cd hyprdots && ./setup.sh | bash
 ```
 
+### Git SSH config
+Basic Git config:
+```bash
+$ git config --global user.name "username"
+$ git config --global user.email email@example.com
+$ git config --global init.defaultBranch main
+```
+Setup SSH key:
+```bash
+$ ssh-keygen -t ed25519 -C "email@example.com"
+$ cat ~/.ssh/<ssh_key.pub>
+```
+Copy and paste in ```Github > Settings > SSH and GPG keys > New SSH key```.
+
 ### Manual installation
 
 1. Create user directories
@@ -60,8 +74,8 @@ $ sudo pacman -Syu
 
 3. Clone this repo and copy its contents into ```~/.config```
 ```bash
-$ git clone https://github.com/uiriansan/hyprdots
-$ cd hyprdots
+$ git clone ---recursive git@github.com:uiriansan/dotfiles.git
+$ cd dotfiles
 $ cp -r . ~/.config
 ```
 
