@@ -95,7 +95,7 @@ $ reflector --verbose --country 'Brazil' -l 5 --sort rate --save /etc/pacman.d/m
 
 10. **Install essentials**
 ```bash
-$ pacstrap /mnt base sudo linux linux-firmware sof-firmware base-devel grub efibootmgr neovim git networkmanager os-prober man-db man-pages intel-ucode dhcpcd
+$ pacstrap /mnt base sudo linux linux-firmware sof-firmware base-devel grub efibootmgr neovim git networkmanager os-prober intel-ucode dhcpcd reflector
 ```
 
 11. **Generate fstab**
