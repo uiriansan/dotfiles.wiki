@@ -150,3 +150,7 @@ $ ./savepkgs.sh
 -- --
 Prev: [Arch Linux installation guide](https://github.com/uiriansan/hyprdots/wiki/)\
 Next: [Extras](https://github.com/uiriansan/hyprdots/wiki/Extras)
+
+```
+setxkbmap -layout us -variant altgr-intl
+```
