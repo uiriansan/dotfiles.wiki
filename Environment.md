@@ -81,7 +81,7 @@ $ cp -r . ~/.config
 
 4. Install essential packages
 ```bash
-$ sudo pacman -S --needed grub ntfs-3g chafa jq clang cmake cronie fasm fastfetch feh fish fzf gdb git glfw btop lua luarocks nasm qemu-desktop npm openssh python-pip python-pipx ripgrep rustup starship vim neovim tmux lsd tree zoxide unzip xclip yazi nvidia nvidia-utils nvidia-settings kitty spotify-launcher sddm qt6-declarative pipewire dunst lxappearance nwg-look playerctl ttf-jetbrains-mono-nerd adobe-source-han-sans-cn-fonts adobe-source-han-sans-jp-fonts adobe-source-han-sans-kr-fonts adobe-source-han-sans-otc-fonts adobe-source-han-sans-tw-fonts adobe-source-han-serif-cn-fonts adobe-source-han-serif-jp-fonts adobe-source-han-serif-kr-fonts adobe-source-han-serif-otc-fonts adobe-source-han-serif-tw-fonts xorg xorg-apps xorg-xinit qtile nitrogen picom zed linux-headers
+$ sudo pacman -S --needed grub ntfs-3g chafa jq clang cmake cronie fasm fastfetch feh fish fzf gdb git glfw btop lua luarocks nasm qemu-desktop npm openssh python-pip python-pipx ripgrep rustup starship vim neovim tmux lsd tree zoxide unzip xclip yazi nvidia nvidia-utils nvidia-settings kitty spotify-launcher steam discord sddm qt6-declarative pipewire dunst lxappearance nwg-look playerctl ttf-jetbrains-mono-nerd adobe-source-han-sans-cn-fonts adobe-source-han-sans-jp-fonts adobe-source-han-sans-kr-fonts adobe-source-han-sans-otc-fonts adobe-source-han-sans-tw-fonts adobe-source-han-serif-cn-fonts adobe-source-han-serif-jp-fonts adobe-source-han-serif-kr-fonts adobe-source-han-serif-otc-fonts adobe-source-han-serif-tw-fonts xorg xorg-apps xorg-xinit qtile nitrogen picom zed linux-headers
 ```
 ```bash
 # yay
