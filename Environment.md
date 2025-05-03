@@ -87,17 +87,14 @@ Edit ```/etc/mkinitcpio.conf``` and add the following module names in the MODULE
 ```bash
 $ EDITOR=nvim sudoedit /etc/mkinitcpio.conf
 
-# Configure modprobe
-$ echo "options nvidia_drm modeset=1 fbdev=1" | sudo tee -a /etc/modprobe.d/nvidia.conf
-
-# Run mkinitcpio
-$ sudo mkinitcpio -P
-
 # Create Nvidia Xorg config file:
 $ nvidia-xconfig
 
 # Check if DRM is enabled (should return Y, and not N):
 $ cat /sys/module/nvidia_drm/parameters/modeset
+
+# Run mkinitcpio
+$ sudo mkinitcpio -P
 ```
 
 6. Configure SDDM
