@@ -81,7 +81,7 @@ $ cp -r . ~/.config
 
 4. Install essential packages
 ```bash
-$ sudo pacman -S --needed grub ntfs-3g chafa jq clang cmake cronie fasm fastfetch feh fish fzf gdb git glfw btop lua luarocks nasm qemu-desktop npm openssh python-pip python-pipx ripgrep rustup starship vim neovim lsd tree zoxide unzip xclip yazi kitty spotify-launcher steam discord sddm qt6-declarative pipewire lxappearance nwg-look playerctl ttf-jetbrains-mono-nerd adobe-source-han-sans-cn-fonts adobe-source-han-sans-jp-fonts adobe-source-han-sans-kr-fonts adobe-source-han-sans-otc-fonts adobe-source-han-sans-tw-fonts adobe-source-han-serif-cn-fonts adobe-source-han-serif-jp-fonts adobe-source-han-serif-kr-fonts adobe-source-han-serif-otc-fonts adobe-source-han-serif-tw-fonts nitrogen picom redshift flameshot zed blender krita linux-headers --asdeps lib32-nvidia-utils
+$ sudo pacman -S --needed grub ntfs-3g chafa jq clang cmake cronie fasm fastfetch feh fish fzf gdb git glfw btop lua luarocks nasm qemu-desktop npm openssh python-pip python-pipx ripgrep rustup starship vim neovim lsd tree zoxide unzip xclip yazi kitty spotify-launcher steam discord sddm qt6-declarative qt6-svg qt6-virtualkeyboard pipewire lxappearance nwg-look playerctl ttf-jetbrains-mono-nerd adobe-source-han-sans-cn-fonts adobe-source-han-sans-jp-fonts adobe-source-han-sans-kr-fonts adobe-source-han-sans-otc-fonts adobe-source-han-sans-tw-fonts adobe-source-han-serif-cn-fonts adobe-source-han-serif-jp-fonts adobe-source-han-serif-kr-fonts adobe-source-han-serif-otc-fonts adobe-source-han-serif-tw-fonts nitrogen picom redshift flameshot zed blender krita linux-headers --asdeps lib32-nvidia-utils
 ```
 ```bash
 # yay
@@ -92,6 +92,7 @@ $ curl -fsSL https://raw.githubusercontent.com/spicetify/cli/main/install.sh | s
 
 # Zen browser
 $ yay -S zen-browser-bin
+$ yay -S redhat-fonts
 ```
 
 5. Configure mkinitcpio\
